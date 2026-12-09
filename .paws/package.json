@@ -1,0 +1,13 @@
+{
+  "name": "paws",
+  "version": "0.34.0",
+  "description": "PAWS - Phased Agent Workflow System",
+  "private": true,
+  "type": "module",
+  "bin": { "paws": "bin/paws.mjs" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node bin/paws.mjs check"
+  },
+  "engines": { "node": ">=20" }
+}

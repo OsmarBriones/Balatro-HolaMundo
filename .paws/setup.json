@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "status": "complete",
+  "stages": [
+    "detect",
+    "understand",
+    "propose",
+    "ask",
+    "approve",
+    "create",
+    "remote",
+    "report"
+  ],
+  "paws": {
+    "version": "0.34.0"
+  },
+  "project": {
+    "name": "Balatro-HolaMundo",
+    "slug": "balatro-holamundo",
+    "description": "A Balatro mod that shows a big animated Hola Mundo banner on the title screen. A first test mod built from the BalatroKit template.",
+    "hasUi": false
+  },
+  "profile": "desktop-app",
+  "variant": {},
+  "repo": {
+    "baseBranch": "main",
+    "visibility": "public",
+    "owner": "OsmarBriones",
+    "remote": null
+  },
+  "languages": {
+    "files": "en",
+    "userFacing": null
+  },
+  "git": {
+    "branchPrefix": "phase/"
+  },
+  "agents": {
+    "tools": [
+      "claude",
+      "gemini"
+    ],
+    "parallel": true,
+    "maxParallel": 3
+  },
+  "secrets": {
+    "local": ".env",
+    "ci": "github-actions"
+  },
+  "limits": {
+    "reviewRounds": 3,
+    "testFixAttempts": 5
+  },
+  "mode": null,
+  "definition": {
+    "round": 0
+  },
+  "answers": [
+    {
+      "id": "name",
+      "value": "Balatro-HolaMundo",
+      "source": "user"
+    },
+    {
+      "id": "description",
+      "value": "A Balatro mod that shows a big animated Hola Mundo banner on the title screen. A first test mod built from the BalatroKit template.",
+      "source": "user"
+    },
+    {
+      "id": "profile",
+      "value": "desktop-app",
+      "source": "user"
+    },
+    {
+      "id": "baseBranch",
+      "value": "main",
+      "source": "default"
+    },
+    {
+      "id": "visibility",
+      "value": "public",
+      "source": "user"
+    },
+    {
+      "id": "agents",
+      "value": [
+        "claude",
+        "gemini"
+      ],
+      "source": "default"
+    },
+    {
+      "id": "parallel",
+      "value": true,
+      "source": "default"
+    }
+  ]
+}

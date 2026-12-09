@@ -1,0 +1,438 @@
+{
+  "schema": 1,
+  "paws": {
+    "version": "0.34.0",
+    "source": "https://github.com/OsmarBriones/paws.git",
+    "commit": "3918bcaff486"
+  },
+  "profile": "desktop-app",
+  "files": {
+    ".agents/skills/paws-adopt/SKILL.md": {
+      "sha256": "9eb90e9030dba9c1a2130bc7b75fa04e090e875318ecf244f57e1aedb35888ed",
+      "status": "managed"
+    },
+    ".agents/skills/paws-analyze/SKILL.md": {
+      "sha256": "8726c82b1aa068363a3eada1455180570be4af20778df63a0ad965624c2f0733",
+      "status": "managed"
+    },
+    ".agents/skills/paws-change-type/SKILL.md": {
+      "sha256": "3f2a80bed790223e56af0738c5444c27c64006fdc5f72067a9d20aafdd504316",
+      "status": "managed"
+    },
+    ".agents/skills/paws-close-phase/SKILL.md": {
+      "sha256": "9914b2e1f6f028745484d8ebcb2cc500bcf6dc5376eee827ef437524a078df38",
+      "status": "managed"
+    },
+    ".agents/skills/paws-define/SKILL.md": {
+      "sha256": "cb2f63c3c6c2866d8205abb8236fcc0221016a67c6742aa7776432caa4039bd6",
+      "status": "managed"
+    },
+    ".agents/skills/paws-design/SKILL.md": {
+      "sha256": "4f7f46bb3e92e87acb5cc35f0c6d1ec08c8c8dcd4e7dedf175a365d9c4633efe",
+      "status": "managed"
+    },
+    ".agents/skills/paws-introspect/SKILL.md": {
+      "sha256": "533769c7c8a76df4bc391e7714fd58f50126f4065bf43a2aa8f0826790c74c2a",
+      "status": "managed"
+    },
+    ".agents/skills/paws-next/SKILL.md": {
+      "sha256": "c8650046470255cc72011c1cdcfc3e0d31682c159363573ca6b884bd66f37c39",
+      "status": "managed"
+    },
+    ".agents/skills/paws-overview/SKILL.md": {
+      "sha256": "a2c415b7944babab10ba4041801eaf0665437dc159fdc50036f500fe6790fe25",
+      "status": "managed"
+    },
+    ".agents/skills/paws-pending/SKILL.md": {
+      "sha256": "9e104df50403bdaf064d5e1ba503d3b5672f8eb82af29326ce0205910b141fab",
+      "status": "managed"
+    },
+    ".agents/skills/paws-plan/SKILL.md": {
+      "sha256": "4259cceda021392f0cda08876aa9c33f2a60f487da821c329e9cd3669d36d30b",
+      "status": "managed"
+    },
+    ".agents/skills/paws-prepare/SKILL.md": {
+      "sha256": "4e50d511c1d8ffc2ccf0ddeb0dde9286d79d681e1db3c57d89fc54eb4d1edd64",
+      "status": "managed"
+    },
+    ".agents/skills/paws-process-pending/SKILL.md": {
+      "sha256": "d814d1abf4698f94510cdeb878f342cc8c8a36bad39edd8a473d1a0d53857211",
+      "status": "managed"
+    },
+    ".agents/skills/paws-promote/SKILL.md": {
+      "sha256": "dcf281b49920e2255feb02f7d0b00ecb53b0f95876d644466c5b22cfe79ed593",
+      "status": "managed"
+    },
+    ".agents/skills/paws-publish/SKILL.md": {
+      "sha256": "c1927ea75f37b99ed91291ddd82a1c04efdb00ce6156ddbefcaa1f9088515866",
+      "status": "managed"
+    },
+    ".agents/skills/paws-release-status/SKILL.md": {
+      "sha256": "30f5d5aa58d3e87a086faad7d8d3745807d0d247fd05dc73d9a42f1d189f15a0",
+      "status": "managed"
+    },
+    ".agents/skills/paws-retrospective/SKILL.md": {
+      "sha256": "8db98ec343c7e933112a88668a08e50186897b9effdc458ca9bb6e8f3605ef80",
+      "status": "managed"
+    },
+    ".agents/skills/paws-review-all/SKILL.md": {
+      "sha256": "b10f0b3bcd943ca666d06902b7a825d266c153739e828e914dc79b77f6c737b5",
+      "status": "managed"
+    },
+    ".agents/skills/paws-review-code/SKILL.md": {
+      "sha256": "ba07364b450d6cc26b6cebe2cdc4bf3056b8e1cfaaf185dd2ba31a9fab5effc7",
+      "status": "managed"
+    },
+    ".agents/skills/paws-review-design/SKILL.md": {
+      "sha256": "08a6c8f20064d41c6883e3e63bcd1d677138ad72615817939e83fd3ff80e3dcd",
+      "status": "managed"
+    },
+    ".agents/skills/paws-review-docs/SKILL.md": {
+      "sha256": "ec84e09e1cfcbdc0fe120b9b2011483823e95e5027f1a7d96f32adbd5543eb0a",
+      "status": "managed"
+    },
+    ".agents/skills/paws-review-security/SKILL.md": {
+      "sha256": "41ee247299d1d8f2b65a48b2a5b2c5d925c2d1c48f88d0180dffcbb0628d52fc",
+      "status": "managed"
+    },
+    ".agents/skills/paws-review-tests/SKILL.md": {
+      "sha256": "cf7cca06dbdb111447e677d82df25452236a7a4a5d4f111e50d41193bdac679a",
+      "status": "managed"
+    },
+    ".agents/skills/paws-review-ux/SKILL.md": {
+      "sha256": "e86bc90dc6640deec3264f84fa00c8c34a9ebe6c0916b31e4c385e1b976c4d27",
+      "status": "managed"
+    },
+    ".agents/skills/paws-review-viability/SKILL.md": {
+      "sha256": "ce9f03b568954d3fb11bf9ec9b02fadcabc3375b4998850322fd98a432cd475c",
+      "status": "managed"
+    },
+    ".agents/skills/paws-roadmap/SKILL.md": {
+      "sha256": "50b2bdbccb89952bf4d9e51797573e500572fc08f8cdb183d8bcbc64180f90cd",
+      "status": "managed"
+    },
+    ".agents/skills/paws-rollback/SKILL.md": {
+      "sha256": "d5f123f54393e9c4afddad43ce83179feaf756f80a6a05ca8b5669b49dc65baa",
+      "status": "managed"
+    },
+    ".agents/skills/paws-run/SKILL.md": {
+      "sha256": "1dc6d3b18dff1ca8956ca8765efdc6ff80efb05167b3f6cbbd41d36b68b91e9e",
+      "status": "managed"
+    },
+    ".agents/skills/paws-setup/SKILL.md": {
+      "sha256": "6fac4ad65b98e6e245a7700a42d9e3048d68d53d1c6f3da2de5009afe4f8f4b6",
+      "status": "managed"
+    },
+    ".agents/skills/paws-update/SKILL.md": {
+      "sha256": "bb840d366ac011515730614300422671a3faa9823d3d68a7df5f501ecb4fab31",
+      "status": "managed"
+    },
+    ".agents/skills/paws-user/SKILL.md": {
+      "sha256": "9520e8dcff3306d617fa6770661eb596cd8b4f1173b719a82a0579116ef7cfed",
+      "status": "managed"
+    },
+    ".agents/skills/paws-work/SKILL.md": {
+      "sha256": "82fe3d8aee81254cb2e80016b08e34559fa50b915dd644fdf0685af04cbfdec0",
+      "status": "managed"
+    },
+    ".paws/bin/paws.mjs": {
+      "sha256": "0c45a966a21e203d8979a0b12cfe98fe7448d4dd6083df7cb833b4e66e9958e7",
+      "status": "managed"
+    },
+    ".paws/core/DEFINITION.md": {
+      "sha256": "290fce1b8b8ba117b8001f875786f62a8e725eb002e9d6467c2cfe873e1e56b9",
+      "status": "managed"
+    },
+    ".paws/core/FORMATS.md": {
+      "sha256": "4bf48a5684573d92306d17a9213a3cbda4cfaee793a92e2ebdc289e0034204d9",
+      "status": "managed"
+    },
+    ".paws/core/RULES.md": {
+      "sha256": "91ef3c703bcf7d9e479acf9882b1cc4a3184d8ae11c19d45923460e147a3c7b7",
+      "status": "managed"
+    },
+    ".paws/core/templates/decision.md": {
+      "sha256": "457cf58fb2311068551e5551a9fcd966f70deef315de5b2f03f068916c53006f",
+      "status": "managed"
+    },
+    ".paws/core/templates/product.md": {
+      "sha256": "f3617c701cf2d1cc3b4a9ce181a635013638523953369c849370f46bdef83ed4",
+      "status": "managed"
+    },
+    ".paws/core/templates/security-requirements.md": {
+      "sha256": "8a4bf444fb3ec451a4db9ec9e80c1e4db6fcf1cf7352b880c2b144e746399b36",
+      "status": "managed"
+    },
+    ".paws/core/templates/threat-model.md": {
+      "sha256": "02d4f5b8b0e2592bab18ecdf4845d5904788668638b5b2499ddb5d4c2f8c173e",
+      "status": "managed"
+    },
+    ".paws/lib/adopt.mjs": {
+      "sha256": "677ff4fc3bc1b9c744c6d9509adff6cafbd12df46fa4a478f6a10a0d975a5a6d",
+      "status": "managed"
+    },
+    ".paws/lib/blocks.mjs": {
+      "sha256": "d9ca5604fdf5f456dfd6b6e60056f1999cdc121b82820be1c7f83c285cb515bb",
+      "status": "managed"
+    },
+    ".paws/lib/branches.mjs": {
+      "sha256": "700785a62c4c2ba42dab3ada5cabe6a65f37229c8f4bcc612948e29e171f784c",
+      "status": "managed"
+    },
+    ".paws/lib/check.mjs": {
+      "sha256": "702a23fef5a75fc4116da5d96d499cac6f09cf95b65c54e264d2ec770e73e18f",
+      "status": "managed"
+    },
+    ".paws/lib/core.mjs": {
+      "sha256": "ab9d1b3447943f02a487b4f621b39b382ca75b7a2e0c96d7d64a19e66e00d5f2",
+      "status": "managed"
+    },
+    ".paws/lib/deployments.mjs": {
+      "sha256": "873a1921ab040a2b9a493e46093c7b3227e0c2267164f9860c8cc2270ce762c3",
+      "status": "managed"
+    },
+    ".paws/lib/distribution.mjs": {
+      "sha256": "1405deb486e26de5789ed5fa5d196bdcd65142dda89dc96a35bcf89ec293a4e7",
+      "status": "managed"
+    },
+    ".paws/lib/expertise.mjs": {
+      "sha256": "833438cd373f73326f1b15e3bd08f2311fd1b00d791cf556977be5d83f753f82",
+      "status": "managed"
+    },
+    ".paws/lib/extensions.mjs": {
+      "sha256": "19f2386bab82620277f52c76da0b4f9a1e0118200df110d107314c011af1a3ec",
+      "status": "managed"
+    },
+    ".paws/lib/friction.mjs": {
+      "sha256": "aa7210b8ce72f6a14b5ed899b27cea8a56b75c4e85fd4a58df6390dd10382ed9",
+      "status": "managed"
+    },
+    ".paws/lib/init.mjs": {
+      "sha256": "ec50f1bfe5f0188fb351f56fbe7954bb42420588ccffb26051bb99accb1d85e6",
+      "status": "managed"
+    },
+    ".paws/lib/integration-lock.mjs": {
+      "sha256": "8392d6beede9083e7fbaf83c473d7268247b982b05e69d13ca5ba2e25581ca6d",
+      "status": "managed"
+    },
+    ".paws/lib/overlap.mjs": {
+      "sha256": "da9b6c864448c48058bd8d2b51b5c67139dac3c3de7590344a4bffa05a9d46bc",
+      "status": "managed"
+    },
+    ".paws/lib/plan-commands.mjs": {
+      "sha256": "b3ef49b91d64e90abbb02e75c6867887c4db12c75dbd01d95d2480ac22f76498",
+      "status": "managed"
+    },
+    ".paws/lib/play.mjs": {
+      "sha256": "3e51fd370828859286468c363f9f8f0eea5a13690a9dc65cb8261ee1235b067f",
+      "status": "managed"
+    },
+    ".paws/lib/practices.mjs": {
+      "sha256": "be8928da83e2b8b58b97133f1d2816dafe041f28a7d38d42adcb310ec222fad2",
+      "status": "managed"
+    },
+    ".paws/lib/profile-change.mjs": {
+      "sha256": "d659324b6878ce70b1d0f938d5c04f2174c07f4e84f062df45e5dce272560d02",
+      "status": "managed"
+    },
+    ".paws/lib/promote.mjs": {
+      "sha256": "1ec9c23504cb1be29bec3886fc38932716c791eef26cac1cdb219c4a081b409e",
+      "status": "managed"
+    },
+    ".paws/lib/records.mjs": {
+      "sha256": "8e96ed8ac3baf725f8279df713db4c4156aa6b012615e6017e61e74e94eb7210",
+      "status": "managed"
+    },
+    ".paws/lib/references.mjs": {
+      "sha256": "93c2544c89486ebcd0cae01df36a6d2a2a2e7199b67ba40962be7f9b993c0f82",
+      "status": "managed"
+    },
+    ".paws/lib/security-requirements.mjs": {
+      "sha256": "f3d5f64bbf1c1b9e7b33682c4a1311e11484266ea0b4981a3d398e42fbeedf46",
+      "status": "managed"
+    },
+    ".paws/lib/setup-change.mjs": {
+      "sha256": "6e20ab4d556101e3b3329e9bb67e67305a670ba1b3908f65a338b1e5adde2351",
+      "status": "managed"
+    },
+    ".paws/lib/status.mjs": {
+      "sha256": "97f2dc313bb6804375c326b8c52490f3f9f590382c1630fe553370aadbe22304",
+      "status": "managed"
+    },
+    ".paws/lib/sync.mjs": {
+      "sha256": "2d1290af1f651b725568441f443e839a4dac2343b4a8498b0120c5cc9ef289b4",
+      "status": "managed"
+    },
+    ".paws/lib/user.mjs": {
+      "sha256": "08d78c41c130cd07ba617c9d1900b8b2ed51720cff7689a8c19e4eca7dc0a2fe",
+      "status": "managed"
+    },
+    ".paws/lib/utilities.mjs": {
+      "sha256": "cba3d882e06675985882ca7e86021796c7328b95f34951ae07101e6c36e8cac8",
+      "status": "managed"
+    },
+    ".paws/lib/waves.mjs": {
+      "sha256": "0f31af93a25a8af17cf6a03fcdd5e828e94ad66897c740fc91d78acc0a33d126",
+      "status": "managed"
+    },
+    ".paws/package.json": {
+      "sha256": "2e56b48afc5dc4559885e0bdb63f8f1d8408d28947dc94e2080c2b75e1bba1f4",
+      "status": "managed"
+    },
+    ".paws/practices/accounts.md": {
+      "sha256": "19b56a0fad1410e131994c6f901d1325a18f0f7a1516c1f7fdde7e57d8a819f4",
+      "status": "managed"
+    },
+    ".paws/practices/data-access.md": {
+      "sha256": "e3481c5373f9b236595d21c5168e7626cc35a90f7b323f1bebfc8d74eb79c24d",
+      "status": "managed"
+    },
+    ".paws/practices/file-names.md": {
+      "sha256": "1c8de54408bb5711d97e77d739661b1de66139c7eae35693726957e173ef16ec",
+      "status": "managed"
+    },
+    ".paws/practices/legal.md": {
+      "sha256": "e5ca2a70e55469d9f9da6755d19b3277cd001d3ebff10bd4579f9481cb443636",
+      "status": "managed"
+    },
+    ".paws/practices/README.md": {
+      "sha256": "0e72927048dd4062180c09e4972e75c3cdab0a6235bf34a1d61d0c1527e80e05",
+      "status": "managed"
+    },
+    ".paws/practices/security.md": {
+      "sha256": "ef8063ff9fa5aafd6ea9c3561267b32a83c509c673c5ddce3fc7dfb267acd866",
+      "status": "managed"
+    },
+    ".paws/practices/ux.md": {
+      "sha256": "5560474d38383f0fa31839250aa74565b14433a2b5cffbcb7cb3f799bb1441a4",
+      "status": "managed"
+    },
+    ".paws/profiles/desktop-app.json": {
+      "sha256": "f2fcbe413c40cda2675bd2eec2dfc9508a558ee5a02219969a34321992caf7ac",
+      "status": "managed"
+    },
+    ".paws/seeds/ci/security.yml.tpl": {
+      "sha256": "d93bf449b6b1cab1cda4b90af53f21f3181febd8c75c60bec81d15e9225c772b",
+      "status": "managed"
+    },
+    ".paws/seeds/docs/architecture.md.tpl": {
+      "sha256": "8a1aaced11c15c94751406378f89efd6defa9964947da6d269637d59ec991b99",
+      "status": "managed"
+    },
+    ".paws/seeds/docs/coding-standards.md.tpl": {
+      "sha256": "e3d33241713730e0c19b0940ffafedd2881d3d38e51a9acb853c1fc33f721154",
+      "status": "managed"
+    },
+    ".paws/seeds/docs/design-system.md.tpl": {
+      "sha256": "84d3df8a91d09efc2913464868e92cdafd29e216e24ff8f5a668add6a37a8d60",
+      "status": "managed"
+    },
+    ".paws/seeds/docs/testing-standards.md.tpl": {
+      "sha256": "ef2b7ad492dcbd15869e458f062fbf0748b11abb833093d7885f6c1deea1236e",
+      "status": "managed"
+    },
+    ".paws/seeds/docs/ux-standards.md.tpl": {
+      "sha256": "0f92dc8aac79380b2934efdfc07a7271b42f4d4c837b764633634d85e3998e80",
+      "status": "managed"
+    }
+  },
+  "skills": {
+    "paws-adopt": {
+      "state": "adopted"
+    },
+    "paws-analyze": {
+      "state": "adopted"
+    },
+    "paws-change-type": {
+      "state": "adopted"
+    },
+    "paws-close-phase": {
+      "state": "adopted"
+    },
+    "paws-define": {
+      "state": "adopted"
+    },
+    "paws-design": {
+      "state": "adopted"
+    },
+    "paws-introspect": {
+      "state": "adopted"
+    },
+    "paws-next": {
+      "state": "adopted"
+    },
+    "paws-overview": {
+      "state": "adopted"
+    },
+    "paws-pending": {
+      "state": "adopted"
+    },
+    "paws-plan": {
+      "state": "adopted"
+    },
+    "paws-prepare": {
+      "state": "adopted"
+    },
+    "paws-process-pending": {
+      "state": "adopted"
+    },
+    "paws-promote": {
+      "state": "adopted"
+    },
+    "paws-publish": {
+      "state": "adopted"
+    },
+    "paws-release-status": {
+      "state": "adopted"
+    },
+    "paws-retrospective": {
+      "state": "adopted"
+    },
+    "paws-review-all": {
+      "state": "adopted"
+    },
+    "paws-review-code": {
+      "state": "adopted"
+    },
+    "paws-review-design": {
+      "state": "adopted"
+    },
+    "paws-review-docs": {
+      "state": "adopted"
+    },
+    "paws-review-security": {
+      "state": "adopted"
+    },
+    "paws-review-tests": {
+      "state": "adopted"
+    },
+    "paws-review-ux": {
+      "state": "adopted"
+    },
+    "paws-review-viability": {
+      "state": "adopted"
+    },
+    "paws-roadmap": {
+      "state": "adopted"
+    },
+    "paws-rollback": {
+      "state": "adopted"
+    },
+    "paws-run": {
+      "state": "adopted"
+    },
+    "paws-setup": {
+      "state": "adopted"
+    },
+    "paws-update": {
+      "state": "adopted"
+    },
+    "paws-user": {
+      "state": "adopted"
+    },
+    "paws-work": {
+      "state": "adopted"
+    }
+  },
+  "updated": "2026-12-09"
+}

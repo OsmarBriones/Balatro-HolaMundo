@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "name": "desktop-app",
+  "extends": "core",
+  "description": "Desktop applications installed on the user's computer, released as installers or portable builds through GitHub Releases",
+  "setup": {
+    "questions": [
+      { "id": "os", "question": "Which operating systems are targeted?", "options": ["windows", "macos", "linux"] }
+    ]
+  },
+  "commands": {
+    "quickTest": "npm run test:quick",
+    "fullTest": "npm test",
+    "run": "npm start"
+  },
+  "environments": {
+    "local": { "run": "npm start", "verify": { "type": "command", "command": "npm run smoke" } },
+    "staging": {
+      "deploy": { "method": "ci-tag", "tagPattern": "v*-rc.*" },
+      "verify": { "type": "command", "expectVersion": true },
+      "rollback": { "method": "revert-commit" },
+      "secrets": { "names": [] }
+    },
+    "production": {
+      "deploy": { "method": "ci-tag", "tagPattern": "v*" },
+      "verify": { "type": "command", "expectVersion": true },
+      "rollback": { "method": "revert-commit" },
+      "secrets": { "names": [] }
+    }
+  },
+  "practices": ["ux.md", "security.md", "legal.md", "data-access.md", "file-names.md"],
+  "tests": { "required": ["quick", "full"], "extra": ["manual"] },
+  "designTasks": [
+    "UI and UX design with the design tool (docs/design), approved by the user"
+  ],
+  "foundationTasks": [
+    "Smoke command that starts the app headless or hidden and reports its version",
+    "Start script for the local environment",
+    "Build script that produces the installer or portable package"
+  ],
+  "humanPending": [
+    {
+      "title": "Decide how builds are signed (or accept unsigned builds) and store any signing certificate in the CI secrets",
+      "priority": "later",
+      "origin": "F2.1",
+      "unblock": "Signing is configured, or the user accepts unsigned builds and the OS warning.",
+      "verify": "The user confirms the decision.",
+      "blocksEnvironments": false
+    }
+  ],
+  "docs": { "required": ["docs/architecture.md", "docs/coding-standards.md", "docs/testing-standards.md"] }
+}

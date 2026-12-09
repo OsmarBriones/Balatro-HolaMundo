@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "environments": {
+    "local": {},
+    "staging": {
+      "approval": "user-request",
+      "deploy": {
+        "method": "manual"
+      },
+      "rollback": {
+        "method": "redeploy-previous"
+      },
+      "secrets": {
+        "location": "github-actions",
+        "names": []
+      }
+    },
+    "production": {
+      "approval": "explicit-confirmation",
+      "deploy": {
+        "method": "manual"
+      },
+      "rollback": {
+        "method": "redeploy-previous"
+      },
+      "secrets": {
+        "location": "github-actions",
+        "names": []
+      }
+    }
+  }
+}
