@@ -1,0 +1,21 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - name: Install tools
+        # Ubuntu packages: luarocks under LuaJIT cannot load the luarocks.org manifest.
+        run: sudo apt-get update -q && sudo apt-get install -y -q luajit lua-busted lua-check
+      - name: Quick tests
+        run: luacheck . && busted
+      - name: Full checks
+        shell: pwsh
+        run: ./external/BalatroKit/skills/package-mod/scripts/package-mod.ps1 -ModPath . -DryRun

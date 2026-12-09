@@ -1,0 +1,3 @@
+[submodule "external/BalatroKit"]
+	path = external/BalatroKit
+	url = https://github.com/OsmarBriones/BalatroKit.git

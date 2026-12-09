@@ -1,0 +1,29 @@
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - name: Package
+        shell: pwsh
+        run: ./external/BalatroKit/skills/package-mod/scripts/package-mod.ps1 -ModPath .
+      - name: GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          tag="${GITHUB_REF_NAME}"
+          notes="$(pwsh -File ./external/BalatroKit/skills/publish-mod/scripts/changelog-section.ps1 -ModPath . -Version "${tag#v}")"
+          flags=()
+          if [[ "$tag" == *-rc.* ]]; then flags+=(--prerelease); fi
+          gh release create "$tag" dist/*.zip --title "$tag" --notes "$notes" "${flags[@]}"

@@ -1,0 +1,13 @@
+{
+  "id": "hola_mundo",
+  "name": "Hola Mundo",
+  "display_name": "Hola Mundo",
+  "author": ["Osmar Briones"],
+  "description": "Shows a big animated Hola Mundo banner on the title screen. A first test mod.",
+  "prefix": "hola",
+  "main_file": "main.lua",
+  "version": "0.1.0",
+  "priority": 0,
+  "badge_colour": "4B6584",
+  "dependencies": ["Steamodded (>=1.*)", "Lovely (>=0.6)"]
+}
