@@ -26,7 +26,7 @@
     "baseBranch": "main",
     "visibility": "public",
     "owner": "OsmarBriones",
-    "remote": null
+    "remote": "https://github.com/OsmarBriones/Balatro-HolaMundo.git"
   },
   "languages": {
     "files": "en",
@@ -93,6 +93,11 @@
       "id": "parallel",
       "value": true,
       "source": "default"
+    },
+    {
+      "id": "remote",
+      "value": "https://github.com/OsmarBriones/Balatro-HolaMundo.git",
+      "source": "user"
     }
   ]
 }
